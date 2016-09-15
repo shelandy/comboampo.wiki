@@ -9,7 +9,10 @@ A combo amplifier design targeted for portable monitoring/playback for two chann
 * use FLOSS tool such as freeCAD to design 
 
 ## Parts
-* Rockford Fosgate Punch p1s4
-* Jensen XA250 200W (50x4＠4ohm)
-* isolatied/sealed cabinate
-
+* Rockford Fosgate [Punch p1s4] (http://www.rockfordfosgate.com/products/details/p1s4-12)
+* [Jensen XA250](http://www.cnet.com/products/jensen-xa250-car-amplifier/specs/) 
+200W (50x4＠4ohm)
+* isolated/sealed cabinet
+* handle
+* wheel and fold-able handle (from recycled luggage)
+* rubber feet
